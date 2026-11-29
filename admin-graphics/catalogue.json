@@ -638,5 +638,171 @@
     "people": [],
     "image": "admin-graphics/originals/BLR-L003.jpg",
     "thumbnail": "admin-graphics/thumbnails/BLR-L003.webp"
+  },
+  {
+    "id": "BLR-R001",
+    "title": "Britain’s future is on the line",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R001.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R001.webp"
+  },
+  {
+    "id": "BLR-R002",
+    "title": "The war for Britain’s future begins",
+    "date": null,
+    "parties": [
+      "Reform UK",
+      "Labour",
+      "Conservatives",
+      "Greens",
+      "Restore Britain",
+      "Liberal Democrats"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R002.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R002.webp"
+  },
+  {
+    "id": "BLR-R004",
+    "title": "Clacton-on-Sea – Bin Count Binface",
+    "date": "2026-07-09",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Count Binface"
+    ],
+    "image": "admin-graphics/originals/BLR-R004.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R004.webp"
+  },
+  {
+    "id": "BLR-R005",
+    "title": "Clacton backs Reform",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R005.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R005.webp"
+  },
+  {
+    "id": "BLR-R006",
+    "title": "Be more than a voter",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R006.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R006.webp"
+  },
+  {
+    "id": "BLR-R007",
+    "title": "Don’t just vote. Join. – Clacton",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R007.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R007.webp"
+  },
+  {
+    "id": "BLR-R008",
+    "title": "The purged and exiled versus the principled walkaways",
+    "date": null,
+    "parties": [
+      "Conservatives",
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R008.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R008.webp"
+  },
+  {
+    "id": "BLR-R014",
+    "title": "Ministry of Justice – foreign offender data",
+    "date": null,
+    "parties": [
+      "Labour"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R014.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R014.webp"
+  },
+  {
+    "id": "BLR-R021",
+    "title": "Are you doing your best to support us getting here?",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R021.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R021.webp"
+  },
+  {
+    "id": "BLR-R022",
+    "title": "Your country needs you",
+    "date": null,
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R022.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R022.webp"
+  },
+  {
+    "id": "BLR-R023",
+    "title": "Will the real Tory please stand up?",
+    "date": null,
+    "parties": [
+      "Restore Britain",
+      "Conservatives"
+    ],
+    "people": [
+      "Rupert Lowe"
+    ],
+    "image": "admin-graphics/originals/BLR-R023.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R023.webp"
+  },
+  {
+    "id": "BLR-R028",
+    "title": "BBQ breaking news alert",
+    "date": null,
+    "parties": [
+      "Labour"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R028.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R028.webp"
+  },
+  {
+    "id": "BLR-R039",
+    "title": "Political donations – David and Goliath",
+    "date": null,
+    "parties": [
+      "Labour",
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R039.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R039.webp"
+  },
+  {
+    "id": "BLR-R060",
+    "title": "Welcome to the puppet show",
+    "date": null,
+    "parties": [
+      "Labour"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R060.jpg",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R060.webp"
   }
 ]
