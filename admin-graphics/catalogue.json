@@ -10,7 +10,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R172.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R172.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R172.webp",
+    "hidden": true
   },
   {
     "id": "BLR-R174",
