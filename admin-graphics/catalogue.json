@@ -1,1 +1,160 @@
-[]
+[
+  {
+    "id": "BLR-R172",
+    "title": "Labour’s customer satisfaction survey",
+    "date": "2026-10-31",
+    "parties": [
+      "Labour"
+    ],
+    "people": [
+      "Andy Burnham"
+    ],
+    "image": "admin-graphics/originals/BLR-R172.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R172.webp"
+  },
+  {
+    "id": "BLR-R174",
+    "title": "Who did you vote for, Daddy?",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R174.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R174.webp"
+  },
+  {
+    "id": "BLR-R175",
+    "title": "Vote Reform to protect our veterans",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R175.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R175.webp"
+  },
+  {
+    "id": "BLR-R178",
+    "title": "Support our medical students",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R178.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R178.webp"
+  },
+  {
+    "id": "BLR-R179",
+    "title": "Affordable social housing for working Britain",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R179.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R179.webp"
+  },
+  {
+    "id": "BLR-R180",
+    "title": "Rebuilding our armed forces",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R180.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R180.webp"
+  },
+  {
+    "id": "BLR-R181",
+    "title": "Support our small business owners",
+    "date": "2026-11-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/originals/BLR-R181.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R181.webp"
+  },
+  {
+    "id": "BLR-R192",
+    "title": "Weak in, weak out",
+    "date": null,
+    "parties": [
+      "Labour"
+    ],
+    "people": [
+      "Andy Burnham"
+    ],
+    "image": "admin-graphics/originals/BLR-R192.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R192.webp"
+  },
+  {
+    "id": "BLR-R203",
+    "title": "Official opposition – EU reset",
+    "date": "2026-11-21",
+    "parties": [
+      "Conservatives"
+    ],
+    "people": [
+      "Kemi Badenoch"
+    ],
+    "image": "admin-graphics/originals/BLR-R203.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R203.webp"
+  },
+  {
+    "id": "BLR-R206",
+    "title": "The Tories have a new Brexit policy",
+    "date": "2026-11-22",
+    "parties": [
+      "Conservatives"
+    ],
+    "people": [
+      "Kemi Badenoch"
+    ],
+    "image": "admin-graphics/originals/BLR-R206.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R206.webp"
+  },
+  {
+    "id": "BLR-R209",
+    "title": "Burexit referendum",
+    "date": "2026-11-22",
+    "parties": [
+      "Labour",
+      "Reform UK"
+    ],
+    "people": [
+      "Andy Burnham"
+    ],
+    "image": "admin-graphics/originals/BLR-R209.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R209.webp"
+  },
+  {
+    "id": "BLR-R212",
+    "title": "Labour never accepted your vote",
+    "date": "2026-11-23",
+    "parties": [
+      "Labour"
+    ],
+    "people": [
+      "Andy Burnham"
+    ],
+    "image": "admin-graphics/originals/BLR-R212.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R212.webp"
+  },
+  {
+    "id": "BLR-R217",
+    "title": "The Church of England’s 11th commandment?",
+    "date": "2026-11-27",
+    "parties": [
+      "Restore Britain"
+    ],
+    "people": [
+      "Rupert Lowe"
+    ],
+    "image": "admin-graphics/originals/BLR-R217.png",
+    "thumbnail": "admin-graphics/thumbnails/BLR-R217.webp"
+  }
+]
