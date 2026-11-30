@@ -1415,5 +1415,18 @@
     "people": [],
     "image": "admin-graphics/originals/BLR-R219.jpg",
     "thumbnail": "admin-graphics/thumbnails/BLR-R219.webp"
+  },
+  {
+    "id": "BLR-newcastle-under-lyme-20261130",
+    "title": "Newcastle-under-Lyme – council tax and budget proposals",
+    "date": "2026-11-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Jonathan Gullis"
+    ],
+    "image": "newcastle-under-lyme-budget-2026.png",
+    "article": "newcastle-under-lyme-council-tax-2026.html"
   }
 ]
