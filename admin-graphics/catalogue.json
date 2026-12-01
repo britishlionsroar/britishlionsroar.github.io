@@ -1475,5 +1475,47 @@
     ],
     "image": "badenoch-straw-woman-covenant-graphic.png",
     "article": "badenoch-straw-woman-covenant.html"
+  },
+  {
+    "id": "BLR-wartime-poster-20261201-1",
+    "title": "Wartime-style poster 1",
+    "date": "2026-12-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Nigel Farage"
+    ],
+    "image": "Nigel Call to Action Canvarssers.png"
+  },
+  {
+    "id": "BLR-wartime-poster-20261201-2",
+    "title": "Wartime-style poster 2",
+    "date": "2026-12-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "image.jpg"
+  },
+  {
+    "id": "BLR-wartime-poster-20261201-3",
+    "title": "Wartime-style poster 3",
+    "date": "2026-12-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "image (1).jpg"
+  },
+  {
+    "id": "BLR-wartime-poster-20261201-4",
+    "title": "Wartime-style poster 4",
+    "date": "2026-12-01",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "image (2).jpg"
   }
 ]
