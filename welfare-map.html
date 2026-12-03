@@ -88,13 +88,14 @@ footer{margin-top:2.5em;border-top:1px solid var(--line);padding-top:14px;text-a
       <div class="zoombar"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zreset" title="Reset" style="font-size:14px">⟲</button></div>
     </div>
     <div class="legend" id="legend"></div>
-    <p class="note">Click any seat on the map, or search above. Darker = more working-age welfare per £1 of tax.</p>
+    <p class="note">Click any seat on the map, or search above, to get its own card. Darker = more working-age welfare per £1 of tax.</p>
   </div>
   <div class="cardbox">
     <canvas id="card" width="1080" height="1350"></canvas>
     <div class="btns">
       <button class="btn" id="dl">Download image</button>
       <button class="btn alt" id="cp">Copy link to this seat</button>
+      <button class="btn alt" id="nat" hidden>Back to national view</button>
       <a class="btn alt" id="art" href="#" hidden>Read the full article</a>
     </div>
     <p class="note" id="cpmsg">&nbsp;</p>
@@ -290,39 +291,96 @@ function drawCard(s) {
   const gap = s.w - s.t;
   ctx.fillText(`Tax raised ${money(s.t)}   ·   Working-age welfare ${money(s.w)}   ·   ${gap > 0 ? 'Shortfall ' + money(gap) : 'Surplus ' + money(-gap)} a year`, 60, by + 32);
 
-  // footer
+  drawFooter();
+}
+
+function drawNational() {
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = '#111'; ctx.fillRect(0, 0, W, 116);
+  ctx.fillStyle = '#c9a24a'; ctx.font = 'bold 44px Georgia, serif'; ctx.textAlign = 'center';
+  ctx.fillText('THE BRITISH LIONS ROAR', W / 2, 58);
+  ctx.fillStyle = '#fff'; ctx.font = '24px Georgia, serif';
+  ctx.fillText('Working-age welfare vs tax  ·  every seat in England and Wales', W / 2, 96);
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#111'; ctx.font = 'bold 64px Georgia, serif'; ctx.fillText('England and Wales', 60, 192);
+  ctx.fillStyle = '#5b5b5b'; ctx.font = '28px Georgia, serif';
+  ctx.fillText(`All ${N} constituencies  ·  ${money(NAT.w)} of working-age welfare a year`, 60, 238);
+  ctx.strokeStyle = '#c9a24a'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(60, 262); ctx.lineTo(W - 60, 262); ctx.stroke();
+  ctx.fillStyle = '#a32a1f'; ctx.font = 'bold 170px Georgia, serif'; ctx.fillText('£' + NAT.x.toFixed(2), 56, 450);
+  ctx.fillStyle = '#111'; ctx.font = '30px Georgia, serif';
+  let y = wrap('in working-age welfare for every £1 workers pay in income tax and National Insurance', 60, 500, 470, 40);
+  ctx.fillStyle = '#111'; ctx.fillRect(60, y + 4, 470, 64);
+  ctx.fillStyle = '#c9a24a'; ctx.font = 'bold 30px Georgia, serif'; ctx.textAlign = 'center';
+  ctx.fillText(`${N - NAT.surplus} of ${N} seats take out more`, 295, y + 47); ctx.textAlign = 'left';
+  ctx.fillStyle = '#5b5b5b'; ctx.font = '26px Georgia, serif';
+  ctx.fillText('than their workers pay in', 60, y + 112);
+  // whole-country choropleth
+  const PX = 580, PY = 282, PW = 440, PH = 490;
+  const k = Math.min(PW / full[2], PH / full[3]);
+  const tx = { x0: minx, y0: miny, k, ox: PX + (PW - full[2] * k) / 2, oy: PY + (PH - full[3] * k) / 2 };
+  ctx.lineJoin = 'round';
+  SEATS.forEach(s => { ctx.beginPath(); drawShape(s.c, tx); ctx.fillStyle = col(s.x); ctx.fill('evenodd'); ctx.strokeStyle = 'rgba(255,255,255,.6)'; ctx.lineWidth = 0.4; ctx.stroke(); });
+  // top ten
+  let by = 804;
+  ctx.fillStyle = '#111'; ctx.font = 'bold 32px Georgia, serif'; ctx.fillText('The ten highest seats', 60, by);
+  ctx.fillStyle = '#5b5b5b'; ctx.font = '22px Georgia, serif'; ctx.fillText('Working-age welfare for every £1 of income tax and NI', 60, by + 32);
+  by += 58;
+  const top = SEATS.slice(0, 10), mx = top[0].x * 1.02;
+  top.forEach((s, i) => {
+    const yy = by + i * 34;
+    ctx.fillStyle = '#111'; ctx.font = '22px Georgia, serif';
+    let nm = s.n; while (ctx.measureText(`${i + 1}. ${nm}…`).width > 340 && nm.length > 4) nm = nm.slice(0, -1); if (nm !== s.n) nm = nm.trim() + '…';
+    ctx.fillText(`${i + 1}. ${nm}`, 60, yy + 20);
+    ctx.fillStyle = '#5b5b5b'; ctx.font = '19px Georgia, serif'; ctx.fillText(s.p, 418, yy + 20);
+    ctx.fillStyle = '#eee'; ctx.fillRect(590, yy + 3, 320, 22);
+    ctx.fillStyle = '#b3261e'; ctx.fillRect(590, yy + 3, 320 * s.x / mx, 22);
+    ctx.fillStyle = '#111'; ctx.font = 'bold 22px Georgia, serif'; ctx.fillText('£' + s.x.toFixed(2), 924, yy + 21);
+  });
+  drawFooter();
+}
+function drawFooter() {
   ctx.fillStyle = '#6b6b6b'; ctx.font = '16px Georgia, serif';
   wrap('Source: Adam Smith Institute Welfare Sustainability Tracker (2025), recalculated by The British Lions Roar. Pension benefits removed (State Pension, Pension Credit, Attendance Allowance); Housing Benefit, PIP and DLA still include some pensioners and children. Tax = modelled income tax and employee NI on employment pay. Boundaries: ONS © Crown copyright (OGL v3.0).', 60, 1242, 710, 20);
   ctx.fillStyle = '#111'; ctx.font = 'bold 21px Georgia, serif'; ctx.fillText('Look up your seat: britishlionsroar.github.io/welfare-map.html', 60, 1334);
-  ctx.textAlign = 'right'; ctx.fillStyle = '#111'; ctx.font = 'italic 40px "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive';
+  ctx.textAlign = 'right'; ctx.font = 'italic 40px "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive';
   ctx.fillText('Steve English', W - 60, 1296);
   ctx.textAlign = 'left';
 }
 
 // ---------- selection ----------
 let cur = null;
+function showNational(fromUser) {
+  if (cur) document.getElementById('p_' + cur.c)?.classList.remove('sel');
+  cur = null; drawNational();
+  document.getElementById('cp').textContent = 'Copy link to this page';
+  document.getElementById('nat').hidden = true;
+  if (fromUser) { history.replaceState(null, '', location.pathname); vb = full.slice(); setVB(); q.value = ''; }
+  document.getElementById('cpmsg').innerHTML = '&nbsp;';
+}
 function select(s, fromUser) {
   if (!s) return;
   if (cur) document.getElementById('p_' + cur.c)?.classList.remove('sel');
   cur = s;
+  document.getElementById('cp').textContent = 'Copy link to this seat';
+  document.getElementById('nat').hidden = false;
   const p = document.getElementById('p_' + s.c); p.classList.add('sel'); p.parentNode.appendChild(p);
   drawCard(s);
   if (fromUser) { history.replaceState(null, '', '#' + s.s); zoomTo(s.c); q.value = s.n; }
   document.getElementById('cpmsg').innerHTML = '&nbsp;';
 }
+document.getElementById('nat').onclick = () => showNational(true);
 document.getElementById('dl').onclick = () => {
-  if (!cur) return;
-  const a = document.createElement('a'); a.download = 'Welfare vs tax - ' + cur.n.replace(/[^A-Za-z0-9 \-]/g, '') + '.png';
+  const a = document.createElement('a'); a.download = 'Welfare vs tax - ' + (cur ? cur.n.replace(/[^A-Za-z0-9 \-]/g, '') : 'England and Wales') + '.png';
   a.href = cv.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove();
 };
 document.getElementById('cp').onclick = async () => {
-  if (!cur) return;
-  const link = PAGE_URL + '#' + cur.s;
+  const link = cur ? PAGE_URL + '#' + cur.s : PAGE_URL;
   try { await navigator.clipboard.writeText(link); document.getElementById('cpmsg').textContent = 'Link copied: ' + link; }
   catch (e) { document.getElementById('cpmsg').textContent = link; }
 };
 if (ARTICLE_URL) { const a = document.getElementById('art'); a.href = ARTICLE_URL; a.hidden = false; }
-window.addEventListener('hashchange', () => { const s = bySlug[location.hash.slice(1)]; if (s) select(s, true); });
+window.addEventListener('hashchange', () => { const s = bySlug[location.hash.slice(1)]; if (s) select(s, true); else if (!location.hash) showNational(false); });
 
 // ---------- table ----------
 const tb = document.querySelector('#tbl tbody');
@@ -343,7 +401,7 @@ renderTable();
 
 // ---------- start ----------
 const start = bySlug[location.hash.slice(1)];
-if (start) select(start, true); else select(SEATS[0], false);
+if (start) select(start, true); else showNational(false);
 </script>
 </body>
 </html>
