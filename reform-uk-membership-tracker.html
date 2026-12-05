@@ -10,7 +10,7 @@
 <meta property="og:title" content="Reform UK Membership Tracker">
 <meta property="og:description" content="Total members, daily, weekly and monthly growth, and the full growth chart since June 2024.">
 <meta property="og:url" content="https://britishlionsroar.github.io/reform-uk-membership-tracker.html">
-<meta property="og:image" content="https://britishlionsroar.github.io/lions-roar-masthead.jpg">
+<meta property="og:image" content="https://britishlionsroar.github.io/lions-roar-publishing-masthead.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@
 </head>
 <body>
 
-<div class="masthead"><a href="index.html"><img src="lions-roar-masthead.jpg" alt="The British Lions Roar"></a></div>
+<div class="masthead"><a href="index.html"><img src="lions-roar-publishing-masthead.jpg" alt="The British Lions Roar Publishing"></a></div>
 
 <section class="hero">
   <h1>Reform UK <span>Membership</span> Tracker</h1>
@@ -95,7 +95,7 @@
   <div class="card about">
     <h2>About This Data</h2>
     <p class="key">On 27 January 2026, Reform UK took its live membership counter off its website. Figures shown here before that date are Reform UK's own published numbers. Figures since then are estimates from a machine-learning model built by an independent anti-Reform campaigner.</p>
-    <p>The creator built his model on the party's own counter history, and no doubt hoped it would tell a different story. It doesn't. Even his own algorithm shows Reform UK's membership still growing.</p>
+    <p>The creator built his model on the party's own counter history, and no doubt hoped it would tell a different story. It doesn't. Even his own algorithm can't hide it: Reform UK has grown more than seven times over since June 2024, from 40,000 members to the figure at the top of this page, and the line is still climbing.</p>
     <p>The page refreshes itself every minute; the underlying figures are collected roughly every 15 minutes.</p>
   </div>
 </main>
@@ -166,9 +166,6 @@
       var g = c.ctx; g.save();
       g.strokeStyle = '#0d1b2a'; g.setLineDash([5, 4]); g.lineWidth = 1.2;
       g.beginPath(); g.moveTo(px, a.top); g.lineTo(px, a.bottom); g.stroke();
-      g.setLineDash([]); g.fillStyle = '#0d1b2a'; g.font = '11px Inter, Arial';
-      g.textAlign = px > a.right - 140 ? 'right' : 'left';
-      g.fillText('Official counter removed', px + (g.textAlign === 'right' ? -6 : 6), a.top + 12);
       g.restore();
     }
   };
