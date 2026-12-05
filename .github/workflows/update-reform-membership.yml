@@ -2,7 +2,7 @@ name: Update Reform membership figures
 
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '4-59/15 * * * *'
   workflow_dispatch:
 
 permissions:
