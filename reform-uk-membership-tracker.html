@@ -128,12 +128,19 @@
   var LIVE = 'https://reform-tracker.steveenglish247.workers.dev';
   function rows(j) { return (j.reform || []).map(function (r) { return [r.recorded_at, r.member_count]; }); }
 
+  var lastFull = 0;
+  function get(p) {
+    return fetch(LIVE + p, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  // Latest 24h every minute; the longer ranges every 10 minutes (keeps well inside the free relay limit).
   function loadLive() {
-    return Promise.all(['/all', '/24h', '/7d', '/30d'].map(function (p) {
-      return fetch(LIVE + p, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
-    })).then(function (res) {
-      var d = { all: rows(res[0]), d24: rows(res[1]), d7: rows(res[2]), d30: rows(res[3]) };
-      if (!d.all.length) throw new Error('empty');
+    var full = !data || !data.live || Date.now() - lastFull > 600000;
+    var paths = full ? ['/24h', '/all', '/7d', '/30d'] : ['/24h'];
+    return Promise.all(paths.map(get)).then(function (res) {
+      var d = full ? { all: rows(res[1]), d7: rows(res[2]), d30: rows(res[3]) } : { all: data.all, d7: data.d7, d30: data.d30 };
+      d.d24 = rows(res[0]); d.live = true;
+      if (!d.all.length || !d.d24.length) throw new Error('empty');
+      if (full) lastFull = Date.now();
       return d;
     });
   }
