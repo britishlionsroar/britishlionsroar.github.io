@@ -1828,5 +1828,15 @@
     "people": [],
     "image": "doomster-pollsters-know-nothing-graphic.png",
     "article": "doomster-pollsters-know-nothing.html"
+  },
+  {
+    "id": "BLR-without-a-brain-20261122",
+    "title": "Without a brain, you vote Labour",
+    "date": "2026-11-22",
+    "parties": [
+      "Labour"
+    ],
+    "people": [],
+    "image": "without-a-brain-20261122.png"
   }
 ]
