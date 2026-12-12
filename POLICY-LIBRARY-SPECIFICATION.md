@@ -38,7 +38,7 @@ This is the single rulebook for anyone working on the library: Claude, ChatGPT o
 |---|---|---|
 | **1. Formal documents and legislation** | Official policy papers, bills and formal programme documents | Full card: Read Online, PDF, View Graphic, Explainer Graphic, Official Source |
 | **2. Substantive policy commitments** | An explicit statement by a Reform MP or frontbencher that a policy is in place or will be (speech, interview, post or statement) where Reform hasn't yet published a document. Example: banning visas from six named countries | **Treated as policy. Full card, same as Tier 1.** We create the PDF from the statement, speech or post, and the summary and explainer graphics. Button label `PDF Download (webpage copy)`, with the standard note on the reading page. This is existing practice (e.g. NHS Hospital Parking, S.A.F.E. Policing, Rebuild Britain's Armed Forces) |
-| **3. Supporting statements and interviews** **[PROPOSED]** | Commentary, interviews or speeches that expand on a policy already in the library. Example: the Danny Kruger interview on Civil Service reform | Not a separate entry. Added as a dated "Related statement" link inside the existing card it supports |
+| **3. Supporting statements and developments** | Commentary, interviews or speeches that expand on a policy already in the library. Example: the Danny Kruger interview on Civil Service reform | Not a separate entry. Added as a dated "Related statement" link inside the existing card it supports |
 
 **Test for Tier 2 versus Tier 3:** does it commit a future Reform government to a specific action that isn't already in the library? If yes, Tier 2. If it explains or restates an existing policy, Tier 3. If it only criticises the government, it doesn't go in.
 
@@ -126,14 +126,16 @@ Tier 2 entries go in **Additional policy announcements** (`#announcements`), as 
 
 Uses the Tier 1 card template (5b) exactly. The category line reads `CATEGORY · DD Month YYYY`, the description names the spokesperson and role, and the PDF button reads `PDF Download (webpage copy)`.
 
-### 5d. Related statement inside an existing card (Tier 3) **[PROPOSED]**
+### 5d. Related statement inside an existing card (Tier 3)
 
-Inserted after the card's `.card-links`:
+Used when a later statement develops a policy already in the library: it restates it, clarifies it, or strengthens or narrows it. No new entry is created, and the entry count does not change. The statement is added to the existing card after `.card-links`. It must say plainly how it changes the existing policy (e.g. "strengthens… from conditional, graded restrictions to an outright ban"), cite the page of the existing document where relevant, and link to the official source. Multiple statements go in date order, newest last.
 
 ```html
-<p class="related"><strong>Related statements:</strong>
-  <a href="OFFICIAL-URL">NAME, DD Month YYYY: short description</a></p>
+<p class="related"><strong>Related statement · DD Month YYYY</strong><br>
+  NAME, ROLE: what was committed. How this changes the policy in this document (page N). <a href="OFFICIAL-URL">Reform UK statement</a></p>
 ```
+
+First use: Ending the Asylum Scam, Zia Yusuf's six-country visa ban, 11 December 2026.
 
 ---
 
@@ -333,7 +335,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Built. Tags `brexit immigration government` |
 | First 25 EU Regulations to Be Repealed | 1 | Announcements (reference compilation) | Built. Official Source = Jenrick's speech; full list from The Guardian and Express/AOL. Tags `brexit economy government` |
 | Heathrow Airport (Third Runway) Bill | 1 | Detailed papers | Built. Webpage copy of Reform announcement + Hansard speech; Official Source = Parliament Bill record. Tags `transport economy` |
-| Six-country visa ban (Yusuf) | 2 | Announcements | Full pack |
+| Six-country visa ban (Yusuf) | 3 | Related statement on Ending the Asylum Scam | Published 12 Dec 2026 |
 | English spelling & grammar tests (Braverman) | 2 | Announcements | Full pack |
 | Tax code simplification (Jenrick) | 2 | Announcements | Full pack |
 | Council opposition to the BBC levy | 2 | Announcements | Full pack |
@@ -372,3 +374,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | First 25 EU Regulations added (entry 35); reference-compilation label and sourcing rule added | Steve |
 | 12 Dec 2026 | Heathrow Third Runway Bill added (entry 36); Hansard copies reproduce the Reform speech and the result, with opposing speeches linked rather than reproduced | Steve |
 | 12 Dec 2026 | Hansard extract rule and official-figure clarification rule approved | Steve |
+| 12 Dec 2026 | Related statement format adopted (5d); first use: Yusuf visa ban on Ending the Asylum Scam. Entry count unchanged at 36 | Steve |
