@@ -145,6 +145,7 @@ Every button must appear in this order. Leave a button out only where the rules 
 |---|---|---|---|---|
 | 1 | `Read Online` | `btn small` | Opens our hosted reading page | Always (Tier 1) |
 | 2 | `PDF Download` | `btn small alt` (teal) | `download` attribute | Always (Tier 1) |
+| 2b | `PDF Download (reference compilation)` | `btn small alt` | `download` attribute | Use when Reform has not published the full content itself and our PDF compiles it from other sources. The card carries a `row-src` line naming those sources, and the Read Online page and PDF say plainly that it is not an official document |
 | 2a | `PDF Download (webpage copy)` | `btn small alt` | `download` attribute | Use this label when the PDF is our copy of a webpage, statement, speech or post, not an official PDF |
 | 3 | `View Graphic` | `btn small` | Opens the summary graphic PNG | Always (Tier 1). Multi-graphic documents use `View Graphics` or `View Graphics — N images`, linking to a gallery page |
 | 4 | `Explainer Graphic` | `btn small` | Opens the explainer PNG | Always (Tier 1), **except** the Party Constitution and the Reform–RN MoU, which keep only their existing graphic |
@@ -301,7 +302,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 34 entries
+## 12. Current inventory: 35 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
@@ -311,7 +312,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
-- **Announcements (4):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty
+- **Announcements (5):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal
 - **Government reform (3):** Restoring Government; Storm and Sunshine; Fixing the Centre
 
 ### Known inconsistencies (to be fixed only with approval)
@@ -328,7 +329,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 |---|---|---|---|
 | Stopping the Burnhamwave | 1 | Detailed papers | Built: reading page, card, gallery entry. Tags `immigration brexit economy` |
 | Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Built. Tags `brexit immigration government` |
-| First 25 EU Regulations to Be Repealed | 1 | Announcements | **Blocked:** GPT verifying. The full list must come from a clean source. The current link runs through a proxy site (web.mswott.net) |
+| First 25 EU Regulations to Be Repealed | 1 | Announcements (reference compilation) | Built. Official Source = Jenrick's speech; full list from The Guardian and Express/AOL. Tags `brexit economy government` |
 | Heathrow Airport (Third Runway) Bill | 1 | Detailed papers (with Election Integrity Bill) | Parliament record located |
 | Six-country visa ban (Yusuf) | 2 | Announcements | Full pack |
 | English spelling & grammar tests (Braverman) | 2 | Announcements | Full pack |
@@ -366,3 +367,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | GPT supplies approved topic tags with every publishing pack | Steve |
 | 12 Dec 2026 | Stopping the Burnhamwave added (entry 33); reading-page figures go in /figures/ | Steve |
 | 12 Dec 2026 | Ten Golden Rules added (entry 34); webpage copies must be verbatim, not summaries | Steve |
+| 12 Dec 2026 | First 25 EU Regulations added (entry 35); reference-compilation label and sourcing rule added | Steve |
