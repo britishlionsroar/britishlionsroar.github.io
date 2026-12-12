@@ -273,6 +273,7 @@ Also on every entry: the 🔗 permalink and the `Copy link` button (`data-policy
   - GPT optimises the file before handing it over. Claude does not receive oversized files to compress afterwards.
 - **Webpage-only announcements and frontbench statements (Tier 2)** are turned into a PDF copy. The button reads `PDF Download (webpage copy)`, and the reading page carries the standard note: *"Reading/PDF copy of an official webpage, prepared [date]. Source wording and table text are retained; layout has been reformatted… This is not a separately issued official policy PDF. Source claims and opinions remain attributable to their author."*
 - **Our own PDFs:** target under 1 MB where practical.
+- **Webpage copies must reproduce the source wording in full.** A summary in our own words is not a webpage copy and is not used as the PDF Download.
 - **Graphics** are optimised to the section 9 targets by GPT before handover.
 - **Reading page template** (from `safe-policing-plan.html`):
   - same navy/teal palette
@@ -300,7 +301,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 33 entries
+## 12. Current inventory: 34 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
@@ -310,7 +311,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
-- **Announcements (3):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy
+- **Announcements (4):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty
 - **Government reform (3):** Restoring Government; Storm and Sunshine; Fixing the Centre
 
 ### Known inconsistencies (to be fixed only with approval)
@@ -326,7 +327,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | Entry | Tier | Section | Status |
 |---|---|---|---|
 | Stopping the Burnhamwave | 1 | Detailed papers | Built: reading page, card, gallery entry. Tags `immigration brexit economy` |
-| Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Source located |
+| Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Built. Tags `brexit immigration government` |
 | First 25 EU Regulations to Be Repealed | 1 | Announcements | **Blocked:** GPT verifying. The full list must come from a clean source. The current link runs through a proxy site (web.mswott.net) |
 | Heathrow Airport (Third Runway) Bill | 1 | Detailed papers (with Election Integrity Bill) | Parliament record located |
 | Six-country visa ban (Yusuf) | 2 | Announcements | Full pack |
@@ -364,3 +365,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | Hosted copies of official PDFs are optimised (text, tables, charts, page numbers and links preserved; originals via Official Source and retained separately); GPT optimises all files before handover | Steve |
 | 12 Dec 2026 | GPT supplies approved topic tags with every publishing pack | Steve |
 | 12 Dec 2026 | Stopping the Burnhamwave added (entry 33); reading-page figures go in /figures/ | Steve |
+| 12 Dec 2026 | Ten Golden Rules added (entry 34); webpage copies must be verbatim, not summaries | Steve |
