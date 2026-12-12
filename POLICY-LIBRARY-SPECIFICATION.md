@@ -274,6 +274,8 @@ Also on every entry: the 🔗 permalink and the `Copy link` button (`data-policy
   - GPT optimises the file before handing it over. Claude does not receive oversized files to compress afterwards.
 - **Webpage-only announcements and frontbench statements (Tier 2)** are turned into a PDF copy. The button reads `PDF Download (webpage copy)`, and the reading page carries the standard note: *"Reading/PDF copy of an official webpage, prepared [date]. Source wording and table text are retained; layout has been reformatted… This is not a separately issued official policy PDF. Source claims and opinions remain attributable to their author."*
 - **Our own PDFs:** target under 1 MB where practical.
+- **Hansard extracts:** reproduce the relevant Reform speaker's contribution in full, with the official vote result and the Bill's legislative status. Label the material clearly as an extract from Hansard, not the complete debate, and link directly to the complete parliamentary record, including opposing contributions. Hansard is reproduced under the Open Parliament Licence.
+- **Where Reform's published figures differ from the official record:** keep Reform's original wording and add an editorial clarification giving the official figure (e.g. Heathrow vote: Reform 89–77, Hansard 91–78).
 - **Webpage copies must reproduce the source wording in full.** A summary in our own words is not a webpage copy and is not used as the PDF Download.
 - **Graphics** are optimised to the section 9 targets by GPT before handover.
 - **Reading page template** (from `safe-policing-plan.html`):
@@ -302,13 +304,13 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 35 entries
+## 12. Current inventory: 36 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
 - **Headline 01–10:** Operation Fortress; Deport All Illegal Migrants; Net Negative Immigration; Our NHS Needs Reform; Raise the Personal Allowance to £15,000; End Lawless Britain; Cut Energy Bills by £250 and Scrap Net Zero; Reverse the Jobs Tax; Rebuild Britain's Armed Forces; Back Small Business Owners
 - **Landlords (2):** Private Landlords; Section 24
-- **Detailed papers (10):** Affordable Social Housing; Apprenticeship Wage Credit; Making Welfare Work; Agriculture & Fishing; Planning Teal Paper; Election Integrity Bill; Ending the Asylum Scam; Economic Rescue Plan; National Security Review; Serving the Crown; Stopping the Burnhamwave
+- **Detailed papers (12):** Affordable Social Housing; Apprenticeship Wage Credit; Making Welfare Work; Agriculture & Fishing; Planning Teal Paper; Election Integrity Bill; Ending the Asylum Scam; Economic Rescue Plan; National Security Review; Serving the Crown; Stopping the Burnhamwave; Heathrow Airport (Third Runway) Bill
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
@@ -330,7 +332,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | Stopping the Burnhamwave | 1 | Detailed papers | Built: reading page, card, gallery entry. Tags `immigration brexit economy` |
 | Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Built. Tags `brexit immigration government` |
 | First 25 EU Regulations to Be Repealed | 1 | Announcements (reference compilation) | Built. Official Source = Jenrick's speech; full list from The Guardian and Express/AOL. Tags `brexit economy government` |
-| Heathrow Airport (Third Runway) Bill | 1 | Detailed papers (with Election Integrity Bill) | Parliament record located |
+| Heathrow Airport (Third Runway) Bill | 1 | Detailed papers | Built. Webpage copy of Reform announcement + Hansard speech; Official Source = Parliament Bill record. Tags `transport economy` |
 | Six-country visa ban (Yusuf) | 2 | Announcements | Full pack |
 | English spelling & grammar tests (Braverman) | 2 | Announcements | Full pack |
 | Tax code simplification (Jenrick) | 2 | Announcements | Full pack |
@@ -368,3 +370,5 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | Stopping the Burnhamwave added (entry 33); reading-page figures go in /figures/ | Steve |
 | 12 Dec 2026 | Ten Golden Rules added (entry 34); webpage copies must be verbatim, not summaries | Steve |
 | 12 Dec 2026 | First 25 EU Regulations added (entry 35); reference-compilation label and sourcing rule added | Steve |
+| 12 Dec 2026 | Heathrow Third Runway Bill added (entry 36); Hansard copies reproduce the Reform speech and the result, with opposing speeches linked rather than reproduced | Steve |
+| 12 Dec 2026 | Hansard extract rule and official-figure clarification rule approved | Steve |
