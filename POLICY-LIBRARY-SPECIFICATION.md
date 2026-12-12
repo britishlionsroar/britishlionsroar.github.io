@@ -306,7 +306,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 36 entries
+## 12. Current inventory: 37 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
@@ -316,7 +316,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
-- **Announcements (5):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal
+- **Announcements (6):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal; Reverse Labour’s Spelling, Grammar and Assessment Changes
 - **Government reform (3):** Restoring Government; Storm and Sunshine; Fixing the Centre
 
 ### Known inconsistencies (to be fixed only with approval)
@@ -336,7 +336,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | First 25 EU Regulations to Be Repealed | 1 | Announcements (reference compilation) | Built. Official Source = Jenrick's speech; full list from The Guardian and Express/AOL. Tags `brexit economy government` |
 | Heathrow Airport (Third Runway) Bill | 1 | Detailed papers | Built. Webpage copy of Reform announcement + Hansard speech; Official Source = Parliament Bill record. Tags `transport economy` |
 | Six-country visa ban (Yusuf) | 3 | Related statement on Ending the Asylum Scam | Published 12 Dec 2026 |
-| English spelling & grammar tests (Braverman) | 2 | Announcements | Full pack |
+| English spelling & grammar tests (Braverman) | 2 | Announcements (webpage copy) | Built. Tag `education` |
 | Tax code simplification (Jenrick) | 2 | Announcements | Full pack |
 | Council opposition to the BBC levy | 2 | Announcements | Full pack |
 | Conversion therapy legislation (Braverman) | 2 or 3 | GPT to check the original statement | Commitment = full pack; position only = related statement |
@@ -375,3 +375,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | Heathrow Third Runway Bill added (entry 36); Hansard copies reproduce the Reform speech and the result, with opposing speeches linked rather than reproduced | Steve |
 | 12 Dec 2026 | Hansard extract rule and official-figure clarification rule approved | Steve |
 | 12 Dec 2026 | Related statement format adopted (5d); first use: Yusuf visa ban on Ending the Asylum Scam. Entry count unchanged at 36 | Steve |
+| 12 Dec 2026 | Spelling, grammar and assessment changes (Braverman) added (entry 37) | Steve |
