@@ -129,11 +129,16 @@ Uses the Tier 1 card template (5b) exactly. The category line reads `CATEGORY ·
 
 ### 5d. Related statement inside an existing card (Tier 3)
 
+**Display rule:** related statements sit inside a collapsed toggle below Official Source, labelled `Related statements (N)` (teal outline, ▾). Collapsed by default; still searchable (a search hit opens it). Short source notes (`card-note`) stay visible below the buttons.
+
+
 Used when a later statement develops a policy already in the library: it restates it, clarifies it, or strengthens or narrows it. No new entry is created, and the entry count does not change. The statement is added to the existing card after `.card-links`. It must say plainly how it changes the existing policy (e.g. "strengthens… from conditional, graded restrictions to an outright ban"), cite the page of the existing document where relevant, and link to the official source. Multiple statements go in date order, newest last.
 
 ```html
-<p class="related"><strong>Related statement · DD Month YYYY</strong><br>
-  NAME, ROLE: what was committed. How this changes the policy in this document (page N). <a href="OFFICIAL-URL">Reform UK statement</a></p>
+<details class="related-toggle"><summary>Related statements (N)</summary>
+<div class="related"><strong>Related statement · DD Month YYYY</strong><br>
+  NAME, ROLE: what was committed. How this changes the policy in this document (page N). <a href="OFFICIAL-URL">Reform UK statement</a></div>
+</details>
 ```
 
 First use: Ending the Asylum Scam, Zia Yusuf's six-country visa ban, 11 December 2026.
@@ -158,7 +163,7 @@ Also on every entry: the 🔗 permalink and the `Copy link` button (`data-policy
 
 ---
 
-## 7. Topic tags and filter **[PROPOSED]**
+## 7. Topic tags and filter (built 13 December 2026)
 
 ### How it works
 - Each entry gets a `data-topics` attribute holding one to three topic keys, e.g. `data-topics="defence resilience"`.
@@ -359,6 +364,25 @@ The producer sends:
 
 The publisher builds the card from section 5, using the content exactly as supplied, and shows Steve before committing.
 
+
+## 15. Publishing checklist (every new entry)
+
+**Before publishing**
+1. Card in the right section, in the fixed card order, with the correct `data-topics` from the approved list.
+2. All five main action buttons point at real files: Read Online, PDF Download, View Graphic, Explainer Graphic, Official Source.
+3. **Share page:** `share/slug.html` (copied from an existing share page) and `policy-graphics/slug-preview.png` (1200 × 630, summary graphic centred on navy). The Copy link button points here; without it the link is broken.
+4. Social metadata on the share page and reading page: og:title, og:image (the preview), twitter:card, matching the entry.
+5. Gallery entry in `all-policy-graphics.html`.
+6. Library count and the footer "Updated" date.
+7. Search and filtering tested: the entry appears under each of its topic buttons and for a search on its title.
+8. Desktop and mobile previews checked.
+9. Inventory and change log in this file.
+
+**After publishing (live addresses)**
+10. All five buttons load.
+11. Copy link destination loads and redirects to the entry.
+12. The Facebook preview image loads, and the share page carries the right title and image.
+
 ---
 
 ## Change log
@@ -383,3 +407,5 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 13 Dec 2026 | MacIntyre resilience interview added as related statement on National Security Review; entry count unchanged at 40 | Steve |
 | 13 Dec 2026 | Kruger Civil Service statement added as related statement on Serving the Crown; original 11-item backlog complete; entry count 40 | Steve |
 | 13 Dec 2026 | Card layout fixed: buttons directly under the title; descriptions, source notes and related statements always below the buttons | Steve |
+| 13 Dec 2026 | Search box and 14 topic filters built; all 40 entries tagged; related statements collapsed into a toggle; share pages and previews added for 9 entries that lacked them; publishing checklist added | Steve |
+| 13 Dec 2026 | Mobile swipe hint for topic buttons; publishing checklist expanded; short source notes stay visible | Steve |
