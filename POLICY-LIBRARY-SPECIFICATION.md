@@ -32,6 +32,13 @@ This is the single rulebook for anyone working on the library: Claude, ChatGPT o
 
 ---
 
+### 1a. Independent status (approved by Steve, 13 December 2026)
+The library must never be mistaken for an official Reform UK website. Keep the main title and branding, but always show:
+- Hero eyebrow: **Independent reference library**.
+- Beneath the introduction, the statement: "Compiled and maintained by Steve English. This is an independent resource, not an official Reform UK website."
+- The same statement in the footer and in the "About this library" section.
+- Meta description, og:description and twitter:description of the library, and the og/twitter descriptions of every `share/` page, say "An independent library compiled by Steve English" (short form; the "not an official Reform UK website" wording is used on the page itself, not in sharing descriptions). New share pages copy this wording.
+
 ## 2. Entry classification (three tiers)
 
 | Tier | What qualifies | Treatment |
@@ -469,3 +476,4 @@ We keep two things: the **public library**, which people browse and share, and t
 | 13 Dec 2026 | 9 supporting sources saved; Burnhamwave original stored; NHS Parking copy replaced with full wording; headline 03, 05–08 and 10 Official Source links made specific; 3 Preparing for Government links moved to Substack | Steve |
 | 13 Dec 2026 | First 25 EU Regulations reclassified as webpage copy (Reform UK LinkedIn post + speech); press references removed; primary-sources-first research rule (16.6) | Steve |
 | 13 Dec 2026 | Graphics: standard disclaimer lines dropped for new graphics; topic chips must use the exact approved labels | Steve |
+| 13 Dec 2026 | Independent status (1a): eyebrow, intro statement, footer, About section and all sharing descriptions state the library is independent and not an official Reform UK website | Steve |
