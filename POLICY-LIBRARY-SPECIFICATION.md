@@ -339,7 +339,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 |---|---|---|---|
 | Stopping the Burnhamwave | 1 | Detailed papers | Built: reading page, card, gallery entry. Tags `immigration brexit economy` |
 | Ten Golden Rules of British Sovereignty | 1 | Announcements (webpage copy) | Built. Tags `brexit immigration government` |
-| First 25 EU Regulations to Be Repealed | 1 | Announcements (reference compilation) | Built. Official Source = Jenrick's speech; full list from The Guardian and Express/AOL. Tags `brexit economy government` |
+| First 25 EU Regulations to Be Repealed | 1 | Announcements (webpage copy) | Built. Full list from Reform UK's LinkedIn post (1 Dec 2026) plus Jenrick's speech; reclassified from reference compilation 13 Dec 2026 |
 | Heathrow Airport (Third Runway) Bill | 1 | Detailed papers | Built. Webpage copy of Reform announcement + Hansard speech; Official Source = Parliament Bill record. Tags `transport economy` |
 | Six-country visa ban (Yusuf) | 3 | Related statement on Ending the Asylum Scam | Published 12 Dec 2026 |
 | English spelling & grammar tests (Braverman) | 2 | Announcements (webpage copy) | Built. Tag `education` |
@@ -365,6 +365,58 @@ The producer sends:
 The publisher builds the card from section 5, using the content exactly as supplied, and shows Steve before committing.
 
 
+## 16. Source preservation (public library and documentary archive)
+
+We keep two things: the **public library**, which people browse and share, and the **documentary archive**, which makes sure we never lose the evidence the library is built on. A summary helps people find their way, but it is never a substitute for the source itself.
+
+### 16.1 Complete preservation
+
+| Source | What we preserve |
+|---|---|
+| Official Reform PDF | The complete, untouched original (`/originals/`) alongside our optimised public copy |
+| Official Reform webpage or announcement | A complete word-for-word copy |
+| Speeches and interviews | The complete published transcript or article |
+| Hansard | The complete relevant debate or proceeding (`/sources/`), even where the public reading page shows only an extract (section 10) |
+| Parliamentary Bills | The complete Bill text once published, plus a dated status record at each stage. Earlier status records are kept |
+| Social media statements | The complete text, a screenshot, and associated media where permitted |
+| Supporting research documents | The complete original, wherever that is lawful |
+| Amended sources | The original version and the updated version, kept separately and dated |
+
+### 16.2 Copyright and public access
+
+- Material that copyright or licensing stops us republishing, in particular **newspaper articles**, is **never uploaded to the public repository**.
+- The public library shows an attributed reference note instead: outlet, author, headline, date and time, the facts relied on, any short permitted quotation, and the original link. The note must say plainly that it is a reference, not the preserved source.
+- A complete **private** copy may be kept where the law allows. Steve saves these himself from his own browser (Print → Save as PDF) into the private archive. Claude does not make full copies of press articles.
+
+### 16.3 Storage
+
+| Location | Contents |
+|---|---|
+| `/sources/` | Supporting material that can lawfully be public: Reform pages, transcripts, Hansard, Bill status records, Reform politicians' posts. Named `slug-YYYY-MM-DD.html` and `.pdf` |
+| `/originals/` | Untouched official documents that can lawfully be public |
+| Private archive (Steve's own storage, outside GitHub) | Anything that cannot be publicly redistributed, mainly press articles |
+| `SOURCES-INVENTORY.md` | One line per preserved source: title, author, publisher, publication date, capture date, original URL, saved filename, and public or private access |
+
+### 16.4 Links in the public library
+
+- Where a saved public copy exists, a **Saved copy** link sits beside the original link: on the card, in related statements and on reading pages.
+- The original link stays for independent checking, but the library must not depend on it.
+- Where the supporting document is already in the library, link to our existing copy and don't duplicate it.
+- If an original address breaks or redirects, update the Official Source link and record the old address on the reading page.
+
+### 16.5 Capture
+
+- Capture through a normal browser at the time the entry is built. Reform's site blocks automated downloads.
+- Endnotes and footnotes inside a document we reproduce are part of that document. They are kept as published, but the sources they cite are not preserved one by one.
+- Webpage copies must be complete. A summary must never be labelled or presented as a webpage copy.
+
+### 16.6 Primary sources first (research rule for GPT)
+
+- Every fact in an entry must come from a primary source: Reform's website, Reform's official social accounts (including LinkedIn and X), its MPs' own accounts, Hansard or Parliament.
+- If GPT cannot find a complete primary source, it must give Steve targeted, copy-paste-ready search terms (one per line) to find it, **before** falling back on press reporting.
+- Press reporting is used only if the primary-source search fails. It is then labelled a reference compilation (button 2b), and the primary-source search is repeated later.
+- First case: the First 25 EU Regulations, where the full list was later found on Reform UK's official LinkedIn post.
+
 ## 15. Publishing checklist (every new entry)
 
 **Before publishing**
@@ -376,12 +428,14 @@ The publisher builds the card from section 5, using the content exactly as suppl
 6. Library count and the footer "Updated" date.
 7. Search and filtering tested: the entry appears under each of its topic buttons and for a search on its title.
 8. Desktop and mobile previews checked.
-9. Inventory and change log in this file.
+9. **Sources preserved** (section 16): complete copies saved (`/sources/`, `/originals/`); press sources given a reference note on the site and listed for Steve’s private archive; a "Saved copy" link beside each external link; every source recorded in `SOURCES-INVENTORY.md`.
+10. Inventory and change log in this file.
 
 **After publishing (live addresses)**
-10. All five buttons load.
-11. Copy link destination loads and redirects to the entry.
-12. The Facebook preview image loads, and the share page carries the right title and image.
+11. All five buttons load.
+12. Copy link destination loads and redirects to the entry.
+13. The Facebook preview image loads, and the share page carries the right title and image.
+14. Every "Saved copy" link loads.
 
 ---
 
@@ -409,3 +463,6 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 13 Dec 2026 | Card layout fixed: buttons directly under the title; descriptions, source notes and related statements always below the buttons | Steve |
 | 13 Dec 2026 | Search box and 14 topic filters built; all 40 entries tagged; related statements collapsed into a toggle; share pages and previews added for 9 entries that lacked them; publishing checklist added | Steve |
 | 13 Dec 2026 | Mobile swipe hint for topic buttons; publishing checklist expanded; short source notes stay visible | Steve |
+| 13 Dec 2026 | Source preservation (section 16): public library and documentary archive separated; complete preservation rules; private archive for press; source inventory; checklist item | Steve |
+| 13 Dec 2026 | 9 supporting sources saved; Burnhamwave original stored; NHS Parking copy replaced with full wording; headline 03, 05–08 and 10 Official Source links made specific; 3 Preparing for Government links moved to Substack | Steve |
+| 13 Dec 2026 | First 25 EU Regulations reclassified as webpage copy (Reform UK LinkedIn post + speech); press references removed; primary-sources-first research rule (16.6) | Steve |
