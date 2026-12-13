@@ -269,6 +269,8 @@ Also on every entry: the 🔗 permalink and the `Copy link` button (`data-policy
 
 - **New summary graphics:** 1122×1402 portrait. **New explainers:** 1920×1280 landscape.
 - All graphics carry Steve English's signature and the Reform UK rosette, consistent with existing graphics.
+- **No standard disclaimers** (e.g. "proposed repeals, not enacted law", "policy proposal, not law"). The heading and attribution already show these are Reform UK commitments. Applies to new graphics; existing graphics are left as they are.
+- **Topic chips** use the approved library labels exactly (section 7), e.g. `Government, Constitution & Elections` as one chip, and match the entry's tags.
 - Keep PNG format. Compress with palette or lossless optimisation, and check small text at 100% zoom before replacing any existing file.
 
 ---
@@ -466,3 +468,4 @@ We keep two things: the **public library**, which people browse and share, and t
 | 13 Dec 2026 | Source preservation (section 16): public library and documentary archive separated; complete preservation rules; private archive for press; source inventory; checklist item | Steve |
 | 13 Dec 2026 | 9 supporting sources saved; Burnhamwave original stored; NHS Parking copy replaced with full wording; headline 03, 05–08 and 10 Official Source links made specific; 3 Preparing for Government links moved to Substack | Steve |
 | 13 Dec 2026 | First 25 EU Regulations reclassified as webpage copy (Reform UK LinkedIn post + speech); press references removed; primary-sources-first research rule (16.6) | Steve |
+| 13 Dec 2026 | Graphics: standard disclaimer lines dropped for new graphics; topic chips must use the exact approved labels | Steve |
