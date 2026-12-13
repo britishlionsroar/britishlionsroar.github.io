@@ -340,7 +340,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | Tax code simplification (Jenrick) | 2 | Announcements (webpage copy) | Built. Tags `economy government` |
 | Council opposition to the BBC levy | 2 | Announcements (webpage copy of both Reform articles) | Built. Tags `economy government` |
 | Conversion therapy legislation (Braverman) | 2 | Announcements (webpage copy of both Reform articles) | Built. Tags `justice education government` |
-| National resilience (MacIntyre) | 2 or 3 | GPT to check the original statement | Same question |
+| National resilience (MacIntyre) | 3 | Related statement on National Security Review | Built |
 | Civil Service reform interview (Kruger) | 3 | Related statement on Serving the Crown | |
 
 ---
@@ -379,3 +379,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | Cap and Shrink the UK Tax Code (Jenrick) added (entry 38) | Steve |
 | 13 Dec 2026 | Keep the BBC Levy Off Council Tax Bills added (entry 39) | Steve |
 | 13 Dec 2026 | Scrap the Draft Conversion Practices Bill added (entry 40) | Steve |
+| 13 Dec 2026 | MacIntyre resilience interview added as related statement on National Security Review; entry count unchanged at 40 | Steve |
