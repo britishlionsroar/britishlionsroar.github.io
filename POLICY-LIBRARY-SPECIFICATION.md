@@ -306,7 +306,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 39 entries
+## 12. Current inventory: 40 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
@@ -316,7 +316,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
-- **Announcements (8):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal; Reverse Labour’s Spelling, Grammar and Assessment Changes; Cap and Shrink the UK Tax Code; Keep the BBC Levy Off Council Tax Bills
+- **Announcements (9):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal; Reverse Labour’s Spelling, Grammar and Assessment Changes; Cap and Shrink the UK Tax Code; Keep the BBC Levy Off Council Tax Bills; Scrap the Draft Conversion Practices Bill
 - **Government reform (3):** Restoring Government; Storm and Sunshine; Fixing the Centre
 
 ### Known inconsistencies (to be fixed only with approval)
@@ -339,7 +339,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 | English spelling & grammar tests (Braverman) | 2 | Announcements (webpage copy) | Built. Tag `education` |
 | Tax code simplification (Jenrick) | 2 | Announcements (webpage copy) | Built. Tags `economy government` |
 | Council opposition to the BBC levy | 2 | Announcements (webpage copy of both Reform articles) | Built. Tags `economy government` |
-| Conversion therapy legislation (Braverman) | 2 or 3 | GPT to check the original statement | Commitment = full pack; position only = related statement |
+| Conversion therapy legislation (Braverman) | 2 | Announcements (webpage copy of both Reform articles) | Built. Tags `justice education government` |
 | National resilience (MacIntyre) | 2 or 3 | GPT to check the original statement | Same question |
 | Civil Service reform interview (Kruger) | 3 | Related statement on Serving the Crown | |
 
@@ -378,3 +378,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 12 Dec 2026 | Spelling, grammar and assessment changes (Braverman) added (entry 37) | Steve |
 | 12 Dec 2026 | Cap and Shrink the UK Tax Code (Jenrick) added (entry 38) | Steve |
 | 13 Dec 2026 | Keep the BBC Levy Off Council Tax Bills added (entry 39) | Steve |
+| 13 Dec 2026 | Scrap the Draft Conversion Practices Bill added (entry 40) | Steve |
