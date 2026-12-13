@@ -111,7 +111,6 @@ Tier 2 entries go in **Additional policy announcements** (`#announcements`), as 
 <article class="card policy-anchor" id="ENTRY-ID">
   <div class="tag">CATEGORY · DATE</div>
   <h3>TITLE <a class="policy-permalink" href="#ENTRY-ID" aria-label="Permanent link to this entry" title="Permanent link to this entry">🔗</a> <button type="button" class="policy-copy" data-policy-id="ENTRY-ID" aria-label="Copy direct link to this policy">Copy link</button></h3>
-  <p>One or two sentence description.</p>
   <div class="card-links">
     <a class="btn small" href="READ-PAGE.html">Read Online</a>
     <a class="btn small alt" href="FILE.pdf" download>PDF Download</a>
@@ -121,6 +120,8 @@ Tier 2 entries go in **Additional policy announcements** (`#announcements`), as 
   </div>
 </article>
 ```
+
+**Card order (fixed):** category/date line → title with 🔗 and Copy link → the five buttons → any extra text below the buttons, in this order: description or source note (`<p class="card-note">`), then related statements (`<p class="related">`). Nothing goes between the title and the buttons.
 
 ### 5c. Policy commitment (Tier 2)
 
@@ -381,3 +382,4 @@ The publisher builds the card from section 5, using the content exactly as suppl
 | 13 Dec 2026 | Scrap the Draft Conversion Practices Bill added (entry 40) | Steve |
 | 13 Dec 2026 | MacIntyre resilience interview added as related statement on National Security Review; entry count unchanged at 40 | Steve |
 | 13 Dec 2026 | Kruger Civil Service statement added as related statement on Serving the Crown; original 11-item backlog complete; entry count 40 | Steve |
+| 13 Dec 2026 | Card layout fixed: buttons directly under the title; descriptions, source notes and related statements always below the buttons | Steve |
