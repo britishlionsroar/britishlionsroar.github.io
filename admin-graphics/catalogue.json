@@ -1877,5 +1877,17 @@
     "image": "admin-graphics/videos/BLR-burnham-billion-video-20261210.mp4",
     "thumbnail": "admin-graphics/thumbnails/BLR-burnham-billion-video-20261210.png",
     "share": "admin-graphics/videos/BLR-burnham-billion-video-20261210.html"
+  },
+  {
+    "id": "BLR-suella-supporters-banner-20261214",
+    "title": "Suella Braverman – Reform MP Supporters Group",
+    "date": "2026-12-14",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Suella Braverman"
+    ],
+    "image": "suella-braverman-reform-mp-supporters-group-banner.png"
   }
 ]
