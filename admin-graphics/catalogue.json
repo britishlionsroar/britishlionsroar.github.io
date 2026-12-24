@@ -1909,5 +1909,29 @@
     "parties": [],
     "people": [],
     "image": "seven-worst-terrorist-organisations-graphic.png"
+  },
+  {
+    "id": "BLR-jenrick-welcome-new-members-20261224",
+    "title": "Robert Jenrick MP – Reform MP Supporters Group – welcome, new members",
+    "date": "2026-12-24",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Robert Jenrick"
+    ],
+    "image": "robert-jenrick-reform-mp-welcome-new-members.png"
+  },
+  {
+    "id": "BLR-dewberry-welcome-new-members-20261224",
+    "title": "Michelle Dewberry – Simply the Best – welcome, new members",
+    "date": "2026-12-24",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [
+      "Michelle Dewberry"
+    ],
+    "image": "michelle-dewberry-simply-the-best-welcome-new-members.png"
   }
 ]
