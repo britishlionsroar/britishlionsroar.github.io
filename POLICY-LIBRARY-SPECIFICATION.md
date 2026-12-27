@@ -321,7 +321,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 
 ---
 
-## 12. Current inventory: 40 entries
+## 12. Current inventory: 41 entries
 
 (This corrects my earlier figure of 33. That count included the "Working Proposals" sub-heading.)
 
@@ -331,7 +331,7 @@ The library page itself is light: 44 KB, and no images load until a button is cl
 - **Programme (1):** First 100 Days
 - **Contract (1):** Our Contract with You 2024
 - **Research & agreements (2):** Party Constitution; Reform–RN Memorandum
-- **Announcements (9):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal; Reverse Labour’s Spelling, Grammar and Assessment Changes; Cap and Shrink the UK Tax Code; Keep the BBC Levy Off Council Tax Bills; Scrap the Draft Conversion Practices Bill
+- **Announcements (10):** NHS Hospital Parking; S.A.F.E. Policing Plan; Scrap the Overnight Visitor Levy; Ten Golden Rules of British Sovereignty; First 25 EU Regulations Proposed for Repeal; Reverse Labour’s Spelling, Grammar and Assessment Changes; Cap and Shrink the UK Tax Code; Keep the BBC Levy Off Council Tax Bills; Scrap the Draft Conversion Practices Bill; Scrap Military Net Zero
 - **Government reform (3):** Restoring Government; Storm and Sunshine; Fixing the Centre
 
 ### Known inconsistencies (to be fixed only with approval)
@@ -477,3 +477,4 @@ We keep two things: the **public library**, which people browse and share, and t
 | 13 Dec 2026 | First 25 EU Regulations reclassified as webpage copy (Reform UK LinkedIn post + speech); press references removed; primary-sources-first research rule (16.6) | Steve |
 | 13 Dec 2026 | Graphics: standard disclaimer lines dropped for new graphics; topic chips must use the exact approved labels | Steve |
 | 13 Dec 2026 | Independent status (1a): eyebrow, intro statement, footer, About section and all sharing descriptions state the library is independent and not an official Reform UK website | Steve |
+| 27 Dec 2026 | Scrap Military Net Zero (MacIntyre) added (entry 41) | Steve |
