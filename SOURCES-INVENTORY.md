@@ -71,6 +71,7 @@ None at present. The press references previously listed for the First 25 EU Regu
 | Keep the BBC Levy Off Council Tax Bills | `bbc-levy-council-tax.html` · `bbc-levy-council-tax.pdf` | https://reformparty.uk/news/reform-councils-bbc-tax |
 | Scrap the Draft Conversion Practices Bill | `conversion-practices-bill.html` · `conversion-practices-bill.pdf` | https://reformparty.uk/news/suella-braverman-trans-bill |
 | Scrap Military Net Zero | `scrap-military-net-zero.html` · `scrap-military-net-zero.pdf` | https://reformparty.uk/news/reform-uk-pledges-to-scrap-military-net-zero-spending-and-redirect-almost-7bn-to-britain-s-armed-forces-according-to-defence-spokesman-angus-macintyre (27 Dec 2026) and https://reformparty.uk/news/british-taxpayer-billions-raf-jet-fuel (2 Dec 2026) |
+| End Free Accommodation and Healthcare for Illegal Migrants | `end-free-accommodation-and-healthcare.html` · `end-free-accommodation-and-healthcare.pdf` | https://reformparty.uk/news/zia-yusuf-reform-uk-deportation-wethersfield-asylum-camp and https://reformparty.uk/news/reform-uk-zia-yusuf-wethersfield-asylum-seekers-gp-care (both 28 Dec 2026) |
 | Restoring Government | `restoring-government.html` · `restoring-government.pdf` | https://dannykruger.substack.com/p/restoring-government |
 | Storm and Sunshine | `storm-and-sunshine.html` · `storm-and-sunshine.pdf` | https://dannykruger.substack.com/p/storm-and-sunshine |
 | Fixing the Centre | `fixing-the-centre.html` · `fixing-the-centre.pdf` | https://dannykruger.substack.com/p/fixing-the-centre |
