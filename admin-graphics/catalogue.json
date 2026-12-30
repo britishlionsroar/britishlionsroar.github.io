@@ -11,7 +11,8 @@
     ],
     "image": "admin-graphics/originals/BLR-R172.png",
     "thumbnail": "admin-graphics/thumbnails/BLR-R172.webp",
-    "hidden": true
+    "hidden": true,
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R174",
@@ -22,7 +23,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R174.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R174.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R174.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R175",
@@ -33,7 +35,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R175.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R175.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R175.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R178",
@@ -44,7 +47,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R178.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R178.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R178.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R179",
@@ -55,7 +59,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R179.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R179.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R179.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R180",
@@ -66,7 +71,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R180.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R180.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R180.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R181",
@@ -77,7 +83,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R181.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R181.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R181.webp",
+    "section": "vote/who"
   },
   {
     "id": "BLR-R192",
@@ -90,7 +97,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R192.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R192.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R192.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R203",
@@ -103,7 +111,8 @@
       "Kemi Badenoch"
     ],
     "image": "admin-graphics/originals/BLR-R203.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R203.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R203.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-R206",
@@ -116,7 +125,8 @@
       "Kemi Badenoch"
     ],
     "image": "admin-graphics/originals/BLR-R206.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R206.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R206.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-R209",
@@ -130,7 +140,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R209.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R209.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R209.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R212",
@@ -143,7 +154,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R212.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R212.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R212.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R217",
@@ -156,7 +168,8 @@
       "Rupert Lowe"
     ],
     "image": "admin-graphics/originals/BLR-R217.png",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R217.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R217.webp",
+    "section": "others/restore"
   },
   {
     "id": "BLR-R042",
@@ -168,7 +181,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R042.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R042.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R042.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R045",
@@ -181,7 +195,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R045.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R045.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R045.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R065",
@@ -192,7 +207,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R065.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R065.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R065.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R066",
@@ -204,7 +220,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R066.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R066.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R066.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R068",
@@ -215,7 +232,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R068.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R068.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R068.webp",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-R071",
@@ -226,7 +244,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R071.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R071.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R071.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R072",
@@ -237,7 +256,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R072.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R072.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R072.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R075",
@@ -246,7 +266,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R075.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R075.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R075.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R076",
@@ -257,7 +278,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R076.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R076.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R076.webp",
+    "section": "issues/identity"
   },
   {
     "id": "BLR-R100",
@@ -277,7 +299,8 @@
       "Nigel Farage"
     ],
     "image": "admin-graphics/originals/BLR-R100.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R100.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R100.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R132",
@@ -286,7 +309,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R132.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R132.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R132.webp",
+    "section": "issues/energy"
   },
   {
     "id": "BLR-R133",
@@ -295,7 +319,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R133.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R133.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R133.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R134",
@@ -306,7 +331,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R134.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R134.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R134.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R135",
@@ -315,7 +341,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R135.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R135.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R135.webp",
+    "section": "issues/energy"
   },
   {
     "id": "BLR-R137",
@@ -326,7 +353,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R137.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R137.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R137.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R139",
@@ -339,7 +367,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R139.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R139.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R139.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R143",
@@ -348,7 +377,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R143.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R143.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R143.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R145",
@@ -359,7 +389,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R145.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R145.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R145.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R148",
@@ -371,7 +402,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R148.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R148.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R148.webp",
+    "section": "issues/media"
   },
   {
     "id": "BLR-R097",
@@ -382,7 +414,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R097.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R097.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R097.webp",
+    "section": "issues/identity"
   },
   {
     "id": "BLR-R098",
@@ -395,7 +428,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R098.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R098.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R098.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R113",
@@ -406,7 +440,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R113.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R113.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R113.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R115",
@@ -418,7 +453,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R115.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R115.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R115.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R152",
@@ -429,7 +465,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R152.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R152.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R152.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R153",
@@ -441,7 +478,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R153.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R153.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R153.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R156",
@@ -454,7 +492,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R156.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R156.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R156.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R160",
@@ -467,7 +506,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R160.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R160.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R160.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R161",
@@ -478,7 +518,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R161.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R161.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R161.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R163",
@@ -489,7 +530,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R163.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R163.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R163.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R166",
@@ -502,7 +544,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R166.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R166.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R166.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R167",
@@ -513,7 +556,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R167.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R167.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R167.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R168",
@@ -525,7 +569,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R168.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R168.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R168.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R170",
@@ -536,7 +581,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R170.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R170.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R170.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R184",
@@ -547,7 +593,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R184.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R184.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R184.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R186",
@@ -556,7 +603,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R186.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R186.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R186.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R187",
@@ -565,7 +613,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R187.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R187.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R187.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R194",
@@ -576,7 +625,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R194.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R194.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R194.webp",
+    "section": "issues/services"
   },
   {
     "id": "BLR-R198",
@@ -587,7 +637,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R198.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R198.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R198.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R218",
@@ -598,7 +649,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R218.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R218.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R218.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-L001",
@@ -611,7 +663,8 @@
       "Kemi Badenoch"
     ],
     "image": "admin-graphics/originals/BLR-L001.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-L001.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-L001.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-L002",
@@ -626,7 +679,8 @@
       "Nigel Farage"
     ],
     "image": "admin-graphics/originals/BLR-L002.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-L002.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-L002.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-L003",
@@ -637,7 +691,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-L003.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-L003.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-L003.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-R001",
@@ -648,7 +703,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R001.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R001.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R001.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R002",
@@ -664,7 +720,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R002.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R002.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R002.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R004",
@@ -677,7 +734,8 @@
       "Count Binface"
     ],
     "image": "admin-graphics/originals/BLR-R004.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R004.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R004.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R005",
@@ -688,7 +746,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R005.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R005.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R005.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R006",
@@ -699,7 +758,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R006.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R006.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R006.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R007",
@@ -710,7 +770,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R007.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R007.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R007.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R008",
@@ -722,7 +783,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R008.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R008.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R008.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R014",
@@ -733,7 +795,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R014.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R014.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R014.webp",
+    "section": "issues/crime"
   },
   {
     "id": "BLR-R021",
@@ -744,7 +807,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R021.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R021.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R021.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R022",
@@ -755,7 +819,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R022.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R022.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R022.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R023",
@@ -769,7 +834,8 @@
       "Rupert Lowe"
     ],
     "image": "admin-graphics/originals/BLR-R023.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R023.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R023.webp",
+    "section": "others/restore"
   },
   {
     "id": "BLR-R028",
@@ -780,7 +846,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R028.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R028.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R028.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R039",
@@ -792,7 +859,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R039.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R039.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R039.webp",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-R060",
@@ -803,7 +871,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R060.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R060.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R060.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R020",
@@ -816,7 +885,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R020.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R020.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R020.webp",
+    "section": "others/uniparty"
   },
   {
     "id": "BLR-R058",
@@ -828,7 +898,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R058.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R058.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R058.webp",
+    "section": "issues/services"
   },
   {
     "id": "BLR-R059",
@@ -837,7 +908,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R059.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R059.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R059.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R061",
@@ -848,7 +920,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R061.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R061.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R061.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R077",
@@ -859,7 +932,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R077.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R077.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R077.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R078",
@@ -870,7 +944,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R078.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R078.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R078.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R081",
@@ -881,7 +956,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R081.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R081.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R081.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R089",
@@ -892,7 +968,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R089.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R089.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R089.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R090",
@@ -903,7 +980,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R090.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R090.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R090.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R091",
@@ -914,7 +992,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R091.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R091.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R091.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R092",
@@ -925,7 +1004,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R092.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R092.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R092.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R093",
@@ -934,7 +1014,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R093.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R093.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R093.webp",
+    "section": "issues/media"
   },
   {
     "id": "BLR-R095",
@@ -949,7 +1030,8 @@
       "Rupert Lowe"
     ],
     "image": "admin-graphics/originals/BLR-R095.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R095.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R095.webp",
+    "section": "others/restore"
   },
   {
     "id": "BLR-R096",
@@ -960,7 +1042,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R096.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R096.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R096.webp",
+    "section": "issues/identity"
   },
   {
     "id": "BLR-R104",
@@ -971,7 +1054,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R104.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R104.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R104.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R106",
@@ -983,7 +1067,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R106.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R106.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R106.webp",
+    "section": "issues/crime"
   },
   {
     "id": "BLR-R108",
@@ -994,7 +1079,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R108.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R108.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R108.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R109",
@@ -1005,7 +1091,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R109.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R109.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R109.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R110",
@@ -1016,7 +1103,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R110.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R110.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R110.webp",
+    "section": "labour/money"
   },
   {
     "id": "BLR-R111",
@@ -1027,7 +1115,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R111.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R111.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R111.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R112",
@@ -1040,7 +1129,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R112.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R112.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R112.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R116",
@@ -1051,7 +1141,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R116.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R116.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R116.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R118",
@@ -1064,7 +1155,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R118.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R118.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R118.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R119",
@@ -1077,7 +1169,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R119.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R119.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R119.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R120",
@@ -1090,7 +1183,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R120.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R120.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R120.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R124",
@@ -1103,7 +1197,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R124.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R124.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R124.webp",
+    "section": "vote/join"
   },
   {
     "id": "BLR-R125",
@@ -1116,7 +1211,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R125.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R125.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R125.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R126",
@@ -1125,7 +1221,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R126.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R126.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R126.webp",
+    "section": "issues/services"
   },
   {
     "id": "BLR-R129",
@@ -1136,7 +1233,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R129.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R129.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R129.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R130",
@@ -1149,7 +1247,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R130.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R130.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R130.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R140",
@@ -1160,7 +1259,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R140.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R140.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R140.webp",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-R142",
@@ -1171,7 +1271,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R142.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R142.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R142.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R147",
@@ -1183,7 +1284,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R147.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R147.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R147.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R149",
@@ -1194,7 +1296,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R149.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R149.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R149.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R150",
@@ -1205,29 +1308,32 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R150.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R150.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R150.webp",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-R151",
-    "title": "Back small business owners – policy 09",
+    "title": "Back small business owners – policy 10",
     "date": "2026-10-05",
     "parties": [
       "Reform UK"
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R151.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R151.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R151.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R155",
-    "title": "Rebuild Britain’s armed forces – policy 10",
+    "title": "Rebuild Britain’s armed forces – policy 09",
     "date": "2026-10-06",
     "parties": [
       "Reform UK"
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R155.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R155.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R155.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R157",
@@ -1238,7 +1344,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R157.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R157.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R157.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-R162",
@@ -1249,7 +1356,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R162.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R162.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R162.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R164",
@@ -1267,7 +1375,8 @@
       "Kemi Badenoch"
     ],
     "image": "admin-graphics/originals/BLR-R164.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R164.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R164.webp",
+    "section": "others/tories"
   },
   {
     "id": "BLR-R165",
@@ -1278,7 +1387,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R165.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R165.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R165.webp",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-R171",
@@ -1290,7 +1400,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R171.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R171.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R171.webp",
+    "section": "others/restore"
   },
   {
     "id": "BLR-R173",
@@ -1303,7 +1414,8 @@
       "Orla Minihane"
     ],
     "image": "admin-graphics/originals/BLR-R173.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R173.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R173.webp",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-R188",
@@ -1312,7 +1424,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R188.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R188.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R188.webp",
+    "section": "issues/energy"
   },
   {
     "id": "BLR-R189",
@@ -1323,7 +1436,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R189.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R189.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R189.webp",
+    "section": "issues/services"
   },
   {
     "id": "BLR-R190",
@@ -1334,7 +1448,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R190.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R190.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R190.webp",
+    "section": "issues/media"
   },
   {
     "id": "BLR-R193",
@@ -1345,7 +1460,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R193.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R193.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R193.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R195",
@@ -1354,7 +1470,8 @@
     "parties": [],
     "people": [],
     "image": "admin-graphics/originals/BLR-R195.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R195.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R195.webp",
+    "section": "issues/identity"
   },
   {
     "id": "BLR-R200",
@@ -1365,7 +1482,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R200.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R200.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R200.webp",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-R213",
@@ -1377,7 +1495,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R213.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R213.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R213.webp",
+    "section": "issues/crime"
   },
   {
     "id": "BLR-R214",
@@ -1390,7 +1509,8 @@
       "Shabana Mahmood"
     ],
     "image": "admin-graphics/originals/BLR-R214.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R214.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R214.webp",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-R215",
@@ -1403,7 +1523,8 @@
       "Andy Burnham"
     ],
     "image": "admin-graphics/originals/BLR-R215.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R215.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R215.webp",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-R219",
@@ -1414,7 +1535,8 @@
     ],
     "people": [],
     "image": "admin-graphics/originals/BLR-R219.jpg",
-    "thumbnail": "admin-graphics/thumbnails/BLR-R219.webp"
+    "thumbnail": "admin-graphics/thumbnails/BLR-R219.webp",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-newcastle-under-lyme-20261130",
@@ -1427,7 +1549,8 @@
       "Jonathan Gullis"
     ],
     "image": "newcastle-under-lyme-budget-2026.png",
-    "article": "newcastle-under-lyme-council-tax-2026.html"
+    "article": "newcastle-under-lyme-council-tax-2026.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-energy-bills-20261130",
@@ -1441,7 +1564,8 @@
       "John Healey",
       "Andy Burnham"
     ],
-    "image": "energy-bills-kick-labour-out.png"
+    "image": "energy-bills-kick-labour-out.png",
+    "section": "issues/energy"
   },
   {
     "id": "BLR-china-spy-scandal-20261130",
@@ -1459,7 +1583,8 @@
       "Steve Reed"
     ],
     "image": "88499746-207f-40c1-b8c8-e88e019c493a.png",
-    "article": "labour-china-spy-scandal.html"
+    "article": "labour-china-spy-scandal.html",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-badenoch-straw-woman-20261201",
@@ -1474,7 +1599,8 @@
       "Rupert Lowe"
     ],
     "image": "badenoch-straw-woman-covenant-graphic.png",
-    "article": "badenoch-straw-woman-covenant.html"
+    "article": "badenoch-straw-woman-covenant.html",
+    "section": "others/tories"
   },
   {
     "id": "BLR-wartime-poster-20261201-1",
@@ -1486,7 +1612,8 @@
     "people": [
       "Nigel Farage"
     ],
-    "image": "Nigel Call to Action Canvarssers.png"
+    "image": "Nigel Call to Action Canvarssers.png",
+    "section": "vote/join"
   },
   {
     "id": "BLR-wartime-poster-20261201-2",
@@ -1496,7 +1623,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "image.jpg?v=8a10d5ee"
+    "image": "image.jpg?v=8a10d5ee",
+    "section": "vote/join"
   },
   {
     "id": "BLR-wartime-poster-20261201-3",
@@ -1506,7 +1634,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "image (1).jpg?v=8a10d5ee"
+    "image": "image (1).jpg?v=8a10d5ee",
+    "section": "vote/join"
   },
   {
     "id": "BLR-wartime-poster-20261201-4",
@@ -1516,7 +1645,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "image (2).jpg?v=8a10d5ee"
+    "image": "image (2).jpg?v=8a10d5ee",
+    "section": "vote/join"
   },
   {
     "id": "BLR-zia-canvassers-20261201",
@@ -1528,7 +1658,8 @@
     "people": [
       "Zia Yusuf"
     ],
-    "image": "Zia Canvarssers.jpg"
+    "image": "Zia Canvarssers.jpg",
+    "section": "vote/join"
   },
   {
     "id": "BLR-burnham-school-satire-20261201",
@@ -1541,7 +1672,8 @@
     "people": [
       "Andy Burnham"
     ],
-    "image": "Bernamm.png"
+    "image": "Bernamm.png",
+    "section": "issues/services"
   },
   {
     "id": "BLR-zia-facts-not-fiction-20261202",
@@ -1553,7 +1685,8 @@
     "people": [
       "Zia Yusuf"
     ],
-    "image": "Zia Join Facts not Fiction.jpg"
+    "image": "Zia Join Facts not Fiction.jpg",
+    "section": "vote/join"
   },
   {
     "id": "BLR-burnham-poll-tax-20261206",
@@ -1566,7 +1699,8 @@
       "Andy Burnham"
     ],
     "image": "burnhams-poll-tax-bbc-licence-fee-graphic.png",
-    "article": "burnhams-poll-tax-bbc-licence-fee.html"
+    "article": "burnhams-poll-tax-bbc-licence-fee.html",
+    "section": "issues/media"
   },
   {
     "id": "BLR-fifteen-fights-left-20261205",
@@ -1577,7 +1711,8 @@
     ],
     "people": [],
     "image": "fifteen-fights-left-2026-graphic.png",
-    "article": "fifteen-fights-left-2026.html"
+    "article": "fifteen-fights-left-2026.html",
+    "section": "vote/join"
   },
   {
     "id": "BLR-thank-you-for-2026-20261205",
@@ -1590,7 +1725,8 @@
       "Nigel Farage"
     ],
     "image": "thank-you-for-2026-graphic.png",
-    "article": "thank-you-for-2026.html"
+    "article": "thank-you-for-2026.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-year-of-growth-20261205",
@@ -1603,7 +1739,8 @@
       "Nigel Farage"
     ],
     "image": "reform-2026-year-of-growth-graphic.png",
-    "article": "reform-2026-year-of-growth.html"
+    "article": "reform-2026-year-of-growth.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-social-housing-20261205",
@@ -1614,7 +1751,8 @@
     ],
     "people": [],
     "image": "social_housing.png",
-    "article": "social-housing-homes-families-responsibilities.html"
+    "article": "social-housing-homes-families-responsibilities.html",
+    "section": "vote/policy"
   },
   {
     "id": "BLR-labour-hid-the-bill-20261205",
@@ -1625,7 +1763,8 @@
     ],
     "people": [],
     "image": "labour-hid-the-union-bill-graphic.png",
-    "article": "labour-hid-the-union-bill.html"
+    "article": "labour-hid-the-union-bill.html",
+    "section": "labour/money"
   },
   {
     "id": "BLR-benefit-overpayments-20261204",
@@ -1639,7 +1778,8 @@
       "Robert Jenrick"
     ],
     "image": "benefits-overpayment-jenrick.png",
-    "article": "benefits-overpayment-jenrick.html"
+    "article": "benefits-overpayment-jenrick.html",
+    "section": "issues/services"
   },
   {
     "id": "BLR-royton-north-victory-20261204",
@@ -1652,7 +1792,8 @@
       "Patrick Maher"
     ],
     "image": "6b108d23-4c6f-4665-8e8d-f34c07c0274d.png",
-    "article": "reform-wins-royton-north.html"
+    "article": "reform-wins-royton-north.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-royton-north-result-20261204",
@@ -1668,7 +1809,8 @@
       "Patrick Maher"
     ],
     "image": "6bcf1e1a-3665-443d-9807-d66063a6c717.png",
-    "article": "reform-wins-royton-north.html"
+    "article": "reform-wins-royton-north.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-labour-28-20261204",
@@ -1684,7 +1826,8 @@
       "Rupert Lowe"
     ],
     "image": "lowe-pollsters-quirk-labour-28-graphic.png",
-    "article": "lowe-pollsters-quirk-labour-28.html"
+    "article": "lowe-pollsters-quirk-labour-28.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-labour-run-manchester-20261204",
@@ -1697,7 +1840,8 @@
       "Garry Bridges"
     ],
     "image": "labour-run-manchester-terrified-graphic.png",
-    "article": "labour-run-manchester-terrified-of-reform.html"
+    "article": "labour-run-manchester-terrified-of-reform.html",
+    "section": "labour/promises"
   },
   {
     "id": "BLR-72-million-legal-20261207",
@@ -1707,7 +1851,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "reform-72-million-donations-legal.png"
+    "image": "reform-72-million-donations-legal.png",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-savings-tax-20261203",
@@ -1718,7 +1863,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "labour-savings-tax-graphic.png"
+    "image": "labour-savings-tax-graphic.png",
+    "section": "labour/money"
   },
   {
     "id": "BLR-political-blockage-20261203",
@@ -1733,7 +1879,8 @@
       "Liberal Democrats"
     ],
     "people": [],
-    "image": "political-blockage-relief.png"
+    "image": "political-blockage-relief.png",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-welfare-heartlands-20261203",
@@ -1745,7 +1892,8 @@
     ],
     "people": [],
     "image": "labour-welfare-heartlands-graphic.png",
-    "article": "labour-welfare-heartlands.html"
+    "article": "labour-welfare-heartlands.html",
+    "section": "issues/services"
   },
   {
     "id": "BLR-brexit-sabotaged-20261202",
@@ -1758,7 +1906,8 @@
     ],
     "people": [],
     "image": "brexit-didnt-fail-sabotaged-by-the-uniparty-graphic.png",
-    "article": "brexit-didnt-fail-sabotaged-by-the-uniparty.html"
+    "article": "brexit-didnt-fail-sabotaged-by-the-uniparty.html",
+    "section": "issues/brexit"
   },
   {
     "id": "BLR-nhs-taxes-20261201",
@@ -1769,7 +1918,8 @@
     ],
     "people": [],
     "image": "twelve-genders-no-mothers-nhs-graphic.png",
-    "article": "twelve-genders-no-mothers-nhs.html"
+    "article": "twelve-genders-no-mothers-nhs.html",
+    "section": "issues/services"
   },
   {
     "id": "BLR-crossbow-knives-20261201",
@@ -1781,7 +1931,8 @@
     ],
     "people": [],
     "image": "crossbow-knife-crime-graphic.jpg",
-    "article": "crossbow-licensing-knife-crime.html"
+    "article": "crossbow-licensing-knife-crime.html",
+    "section": "issues/crime"
   },
   {
     "id": "BLR-rosebank-20261207",
@@ -1792,7 +1943,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "labour-not-listening-rosebank.jpg"
+    "image": "labour-not-listening-rosebank.jpg",
+    "section": "issues/energy"
   },
   {
     "id": "BLR-santa-working-class-20261207",
@@ -1803,7 +1955,8 @@
       "Reform UK"
     ],
     "people": [],
-    "image": "santa-labour-working-class.png"
+    "image": "santa-labour-working-class.png",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-piddington-ashton-20261129",
@@ -1816,7 +1969,8 @@
       "Angela Rayner"
     ],
     "image": "piddington-rayner-asylum-camp-graphic.png",
-    "article": "piddington-rayner-asylum-camp.html"
+    "article": "piddington-rayner-asylum-camp.html",
+    "section": "issues/immigration"
   },
   {
     "id": "BLR-doomster-pollsters-20261207",
@@ -1827,7 +1981,8 @@
     ],
     "people": [],
     "image": "doomster-pollsters-know-nothing-graphic.png",
-    "article": "doomster-pollsters-know-nothing.html"
+    "article": "doomster-pollsters-know-nothing.html",
+    "section": "vote/wins"
   },
   {
     "id": "BLR-without-a-brain-20261122",
@@ -1837,7 +1992,8 @@
       "Labour"
     ],
     "people": [],
-    "image": "without-a-brain-20261122.png"
+    "image": "without-a-brain-20261122.png",
+    "section": "humour/memes"
   },
   {
     "id": "BLR-burnham-tv-licence-20261209",
@@ -1849,7 +2005,8 @@
     "people": [
       "Andy Burnham"
     ],
-    "image": "Two faced Burntham.png"
+    "image": "Two faced Burntham.png",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-coffee-levy-20261209",
@@ -1861,7 +2018,8 @@
     "people": [
       "Andy Burnham"
     ],
-    "image": "Labour funding the invasion.png"
+    "image": "Labour funding the invasion.png",
+    "section": "labour/money"
   },
   {
     "id": "BLR-burnham-billion-video-20261210",
@@ -1876,7 +2034,8 @@
     "video": "admin-graphics/videos/BLR-burnham-billion-video-20261210.mp4",
     "image": "admin-graphics/videos/BLR-burnham-billion-video-20261210.mp4",
     "thumbnail": "admin-graphics/thumbnails/BLR-burnham-billion-video-20261210.png",
-    "share": "admin-graphics/videos/BLR-burnham-billion-video-20261210.html"
+    "share": "admin-graphics/videos/BLR-burnham-billion-video-20261210.html",
+    "section": "labour/burnham"
   },
   {
     "id": "BLR-suella-supporters-banner-20261214",
@@ -1888,7 +2047,8 @@
     "people": [
       "Suella Braverman"
     ],
-    "image": "suella-braverman-reform-mp-supporters-group-banner.png"
+    "image": "suella-braverman-reform-mp-supporters-group-banner.png",
+    "section": "groups/banners"
   },
   {
     "id": "BLR-suella-welcome-new-members-20261214",
@@ -1900,7 +2060,8 @@
     "people": [
       "Suella Braverman"
     ],
-    "image": "suella-braverman-reform-mp-welcome-new-members.png"
+    "image": "suella-braverman-reform-mp-welcome-new-members.png",
+    "section": "groups/welcome"
   },
   {
     "id": "BLR-seven-worst-terrorist-organisations-20261221",
@@ -1908,7 +2069,8 @@
     "date": "2026-12-21",
     "parties": [],
     "people": [],
-    "image": "seven-worst-terrorist-organisations-graphic.png"
+    "image": "seven-worst-terrorist-organisations-graphic.png",
+    "section": "issues/identity"
   },
   {
     "id": "BLR-jenrick-supporters-banner-20261227",
@@ -1920,7 +2082,8 @@
     "people": [
       "Robert Jenrick"
     ],
-    "image": "robert-jenrick-reform-mp-supporters-group-banner.png"
+    "image": "robert-jenrick-reform-mp-supporters-group-banner.png",
+    "section": "groups/banners"
   },
   {
     "id": "BLR-jenrick-welcome-new-members-20261224",
@@ -1932,7 +2095,8 @@
     "people": [
       "Robert Jenrick"
     ],
-    "image": "robert-jenrick-reform-mp-welcome-new-members.png"
+    "image": "robert-jenrick-reform-mp-welcome-new-members.png",
+    "section": "groups/welcome"
   },
   {
     "id": "BLR-dewberry-welcome-new-members-20261224",
@@ -1944,7 +2108,8 @@
     "people": [
       "Michelle Dewberry"
     ],
-    "image": "michelle-dewberry-simply-the-best-welcome-new-members.png"
+    "image": "michelle-dewberry-simply-the-best-welcome-new-members.png",
+    "section": "groups/welcome"
   },
   {
     "id": "BLR-commonsense-group-banner-20261224",
@@ -1954,7 +2119,8 @@
     "people": [
       "Commonsense Politics UK"
     ],
-    "image": "commonsense-politics-uk-group-banner.png"
+    "image": "commonsense-politics-uk-group-banner.png",
+    "section": "groups/banners"
   },
   {
     "id": "BLR-commonsense-welcome-new-members-20261224",
@@ -1964,7 +2130,8 @@
     "people": [
       "Commonsense Politics UK"
     ],
-    "image": "commonsense-politics-uk-welcome-new-members.png"
+    "image": "commonsense-politics-uk-welcome-new-members.png",
+    "section": "groups/welcome"
   },
   {
     "id": "BLR-one-gp-368-wethersfield-20261228",
@@ -1978,6 +2145,177 @@
       "Zia Yusuf"
     ],
     "image": "one-gp-368-asylum-seekers-wethersfield.png",
-    "article": "one-gp-368-asylum-seekers-wethersfield.html"
+    "article": "one-gp-368-asylum-seekers-wethersfield.html",
+    "section": "issues/immigration"
+  },
+  {
+    "id": "BLR-if-you-want-01-20261230",
+    "title": "If you want the boats stopped – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-01-stop-the-boats.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-01-stop-the-boats.png",
+    "section": "vote/want",
+    "order": 1,
+    "keywords": [
+      "Operation Fortress: Stop the Boats",
+      "policy 01"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-02-20261230",
+    "title": "If you want illegal migrants deported – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-02-deport-illegal-migrants.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-02-deport-illegal-migrants.png",
+    "section": "vote/want",
+    "order": 2,
+    "keywords": [
+      "Deport All Illegal Migrants",
+      "policy 02"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-03-20261230",
+    "title": "If you want net negative immigration – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-03-net-negative-immigration.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-03-net-negative-immigration.png",
+    "section": "vote/want",
+    "order": 3,
+    "keywords": [
+      "Net Negative Immigration",
+      "policy 03"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-04-20261230",
+    "title": "If you want an NHS that puts patients first – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-04-nhs.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-04-nhs.png",
+    "section": "vote/want",
+    "order": 4,
+    "keywords": [
+      "Our NHS Needs Reform",
+      "policy 04"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-05-20261230",
+    "title": "If you want to keep more of your pay – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-05-personal-allowance.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-05-personal-allowance.png",
+    "section": "vote/want",
+    "order": 5,
+    "keywords": [
+      "Raise the Personal Allowance to £15,000",
+      "policy 05"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-06-20261230",
+    "title": "If you want safe streets again – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-06-end-lawless-britain.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-06-end-lawless-britain.png",
+    "section": "vote/want",
+    "order": 6,
+    "keywords": [
+      "End Lawless Britain",
+      "policy 06"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-07-20261230",
+    "title": "If you want £250 off your energy bills – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-07-energy-bills.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-07-energy-bills.png",
+    "section": "vote/want",
+    "order": 7,
+    "keywords": [
+      "Cut Energy Bills by £250 and Scrap Net Zero",
+      "policy 07"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-08-20261230",
+    "title": "If you want hard work to pay – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-08-hard-work.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-08-hard-work.png",
+    "section": "vote/want",
+    "order": 8,
+    "keywords": [
+      "Reverse the Jobs Tax and Reward Hard Work",
+      "policy 08"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-09-20261230",
+    "title": "If you want strong armed forces – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-09-armed-forces.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-09-armed-forces.png",
+    "section": "vote/want",
+    "order": 9,
+    "keywords": [
+      "Rebuild Britain’s Armed Forces",
+      "policy 09"
+    ]
+  },
+  {
+    "id": "BLR-if-you-want-10-20261230",
+    "title": "If you want a thriving high street – vote Reform UK",
+    "date": "2026-12-30",
+    "parties": [
+      "Reform UK"
+    ],
+    "people": [],
+    "image": "admin-graphics/vote-reform-uk/vote-reform-uk-10-small-business.png",
+    "thumbnail": "admin-graphics/vote-reform-uk/thumbnails/vote-reform-uk-10-small-business.png",
+    "section": "vote/want",
+    "order": 10,
+    "keywords": [
+      "Back Small Business Owners",
+      "policy 10"
+    ]
   }
 ]
