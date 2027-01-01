@@ -25,10 +25,10 @@ h1,h2,h3,p{margin:0}h2{font-size:28px;line-height:1.15}button,input,select{font:
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>header{background:#111;color:#fff;padding-block:28px 24px;border-bottom:5px solid #c8961a}header h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;max-width:20ch}header p{margin-top:12px;max-width:66ch;color:#ddd}header .by{font-size:14px;color:#bbb}
-#q{width:100%;background:#fff;color:#111;border:0;padding:12px 16px;font-size:20px;min-height:56px;margin-top:18px}</style>
+#sf{display:flex;margin-top:18px}#sf button{background:#c8961a;color:#111;border:0;padding:0 26px;font:inherit;font-size:18px;font-weight:700;cursor:pointer;flex:none}@media(max-width:480px){#sf button{padding:0 16px}}#sf button:hover{background:#e0b64a}#n{scroll-margin-top:16px}#q{flex:1;min-width:0;width:100%;border-radius:0;background:#fff;color:#111;border:0;padding:12px 16px;font-size:20px;min-height:56px}</style>
 <header><div class="w"><h1>UK Halal Food Certification and Transparency Library</h1>
 <p>An independently researched database of UK food manufacturers, retailers, restaurants, products and halal certification arrangements.</p>
-<label for="q" style="position:absolute;left:-9999px">Search the library</label><input id="q" type="search" placeholder="Search a brand, product, town or barcode" autocomplete="off">
+<label for="q" style="position:absolute;left:-9999px">Search the library</label><form id="sf" role="search"><input id="q" type="search" placeholder="Brand, product or town" enterkeyhint="search" autocomplete="off"><button type="submit">Search</button></form>
 <p class="by">Compiled by Steve English. Last updated 1 January 2027.</p><p style="margin-top:14px"><button class="fix" type="button">Submit a correction</button></p></div></header>
 <style>.loud{background:#ffcf33;color:#111;padding-block:26px}.loud h2{font-size:clamp(25px,3.4vw,36px);line-height:1.1;max-width:26ch}.loud p{max-width:70ch;margin-top:10px;font-size:17px}.loud a{color:#111}.loud summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;padding-top:12px;margin-top:6px}.say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,2fr);gap:4px 24px;padding-block:14px;border-top:1px solid #111}.say b{font-size:18px}.say small{font-size:14px;display:block}.say .no{font-weight:700}@media(max-width:720px){.say{grid-template-columns:minmax(0,1fr)}.say:first-child{display:none}}.gap{border-left:5px solid #d9480f;padding-left:10px;margin-block:8px;font-weight:700}</style>
 <section class="loud"><div class="w"><h2>"We don't ask for halal" is not "we don't buy halal"</h2>
@@ -43,7 +43,7 @@ h1,h2,h3,p{margin:0}h2{font-size:28px;line-height:1.15}button,input,select{font:
 .more{display:block;margin:20px auto 40px}@media(max-width:720px){.r{grid-template-columns:minmax(0,1fr)}}</style>
 <nav aria-label="Sections"><div class="w" id="tabs"></div></nav>
 <main class="w"><div class="f"><select id="st" aria-label="Status"></select><select id="ca" aria-label="Category"></select><select id="ce" aria-label="Certifier"></select><select id="me" aria-label="Meat or non-meat"><option value="">Meat and non-meat</option><option>Meat</option><option>Non-meat</option></select><button id="cl">Clear</button><label style="display:flex;align-items:center;gap:8px;min-height:44px"><input type="checkbox" id="un" style="min-height:0;width:20px;height:20px">Include unconfirmed pack labels</label></div>
-<div class="f" style="padding-top:0"><span id="n" role="status">Loading the library…</span><button id="cp">Copy these results with links</button></div>
+<div class="f" style="padding-top:0"><span id="n" role="status">Loading the library…</span><span style="display:flex;gap:10px;flex-wrap:wrap"><button id="ns" type="button">New search</button><button id="cp">Copy these results with links</button></span></div>
 <div id="list"></div><button class="more" id="more" hidden>Show more</button></main>
 <style>.key{background:var(--soft);padding-block:40px;border-top:5px solid #c8961a}.key .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 40px;margin-top:20px}.key h3{font-size:18px;margin-bottom:4px}.key p{max-width:68ch}footer{background:#111;color:#ccc;padding-block:24px;font-size:14px}footer a{color:#e0b64a}footer p+p{margin-top:8px}</style>
 <section class="key"><div class="w"><h2>What each status means</h2><div class="g" id="key"></div>
@@ -114,6 +114,8 @@ try{const q=await fetch('https://api.web3forms.com/submit',{method:'POST',header
 catch(x){m.textContent='Not sent. Your text is still here, so please try again.'}$('fs').disabled=false};
 $('list').onclick=e=>{const x=e.target.closest('.fx');if(x){openF(x.dataset.n);return}const b=e.target.closest('.co');if(!b)return;co=b.dataset.c;tab='All';$('q').value='';for(const i of['st','ca','ce','me'])$(i).value='';tabs();go();$('tabs').scrollIntoView()};
 $('un').onchange=()=>{tabs();go()};$('q').oninput=()=>{co='';go()};for(const i of['st','ca','ce','me'])$(i).onchange=go;
+$('sf').onsubmit=e=>{e.preventDefault();co='';go();$('q').blur();$('n').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('ns').onclick=()=>{$('cl').click();scrollTo(0,0);$('q').focus()};
 $('cl').onclick=()=>{co='';$('q').value='';for(const i of['st','ca','ce','me'])$(i).value='';go()};
 $('more').onclick=()=>{lim+=60;draw()};
 $('cp').onclick=async()=>{const t=V.map(r=>[r.n,r.s+(r.b?' ('+r.b+')':''),r.d,r.g?"What it doesn't say: "+r.g:'',r.u,...(r.e||[])].filter(Boolean).join('\n')).join('\n\n');try{await navigator.clipboard.writeText(t);$('cp').textContent='Copied '+V.length}catch(e){$('cp').textContent='Copy was blocked'}setTimeout(()=>$('cp').textContent='Copy these results with links',2500)};
